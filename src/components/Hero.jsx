@@ -1,5 +1,14 @@
-// imges
+
 import women_and_robat from '../assets/women_and_robat.png';
+import Avtomatiz from '../assets/Avtomatiz.png';
+import Greenscreen from '../assets/Greenscreen.png';
+import Kandidat from '../assets/Kandidat.png';
+import Ochenka from '../assets/Ochenka.png';
+import Doverie from '../assets/Doverie.png';
+import Hours from '../assets/Hours.png';
+import Likebot from '../assets/Likebot.png';
+
+
 
 const Hero = () => {
   return (
@@ -21,10 +30,32 @@ const Hero = () => {
           </p>
         </div>
 
-        <div className="w-[334px] h-auto md:w-[420px] md:h-auto">
+        <div className="w-[294px] h-auto md:w-[420px] md:h-auto">
           <img src={women_and_robat} alt="Hero" className="w-full" />
         </div>
       </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-7xl mx-auto mt-12 px-4">
+        <img src={Greenscreen} alt="Скрининг" className="rounded-2xl shadow-md w-full" />
+        <img src={Kandidat} alt="Лучшие кандидаты" className="rounded-2xl shadow-md w-full" />
+        <img src={Avtomatiz} alt="Автоматизация" className="rounded-2xl shadow-md w-full" />
+        <img src={Ochenka} alt="Оценка" className="rounded-2xl shadow-md w-full -mt-16" />
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-7xl mx-auto mt-8 px-4">
+        <img src={Doverie} alt="Доверие" className="rounded-2xl shadow-md w-full " />
+        <img src={Likebot} alt="Рейтинг" className="rounded-2xl shadow-md w-full " />
+        <img src={Hours} alt="Экономия времени" className="rounded-2xl shadow-md w-full" />
+      </div>
+
+      {/* Кнопка */}
+      <div className="flex justify-center mt-10">
+        <button className="bg-black text-white px-8 py-3 rounded-full text-lg hover:opacity-90 transition">
+          Узнать больше
+        </button>
+      </div>
+      
+
     </section>
   );
 };

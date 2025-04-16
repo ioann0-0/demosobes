@@ -1,5 +1,6 @@
 
 
+import Block_1 from './components/Block_1'
 import Header from './components/Header'
 import Hero from './components/Hero'
 // import Screening from './components/Screening'
@@ -10,6 +11,7 @@ function App() {
       <Header />
       <Hero />
       {/* <Screening /> */}
+      < Block_1/>
     </div>
 
   )

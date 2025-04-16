@@ -1,32 +1,3 @@
-// import { FaWhatsapp } from 'react-icons/fa';
-// import logoSoBes from '../assets/Frame_6960.svg';
-// import Button_HR from '../assets/Button_HR.png';
-
-// const Header = () => {
-//     return (
-//       <header className=" mt-4 left-0 w-[80%] h-24 z-50 bg-white px-10 py-5 flex justify-between items-center rounded-[20px]">
-//         <a href=''><img src={logoSoBes}></img></a>
-//         <nav className="space-x-6 hidden md:block">
-//           <a href="#" className="scheme-dark hover:text-black">Возможности</a>
-//           <a href="#" className="scheme-dark hover:text-black">Кейсы</a>
-//           <a href="#" className="scheme-dark hover:text-black">Почему Sobes?</a>
-//           <a href="#" className="scheme-dark hover:text-black">Отзывы</a>
-//         </nav>
-//         <div className='w-[3px] h-[80%] bg-[#f2f3f7] '></div>
-//         <div className="flex space-x-6">
-//           <button className="text-gray-700">Войти как HR</button>
-//           <button className="bg-black text-white px-3 py-2 rounded-[12px] hover:bg-black-600 transition">
-//             Получить консультацию
-//           </button>
-//           <a href=''><img className='' src={Button_HR}></img> </a>
-//         </div>
-//       </header>
-//     )
-//   }
-  
-//   export default Header
-
-// react lib
 import { useState } from 'react';
 
 

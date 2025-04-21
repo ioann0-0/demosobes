@@ -18,7 +18,7 @@ const Header = () => {
   const toggleMenu = () => setMenuOpen(!menuOpen);
 
   return (
-    <header className="mt-4 left-0 w-[80%]  h-24 z-50 bg-white px-10 py-5 flex justify-between items-center rounded-[20px]">
+    <header tabIndex="-1" className="md: fixed left-1/2 transform -translate-x-1/2 mt-4 left-0 w-[80%] md:w-[60%]  h-24 z-50 bg-white px-10 py-5 flex justify-between items-center rounded-[20px]">
       {/* Логотип */}
       <a href='' >
         <img src={logoSoBes} alt="Logo" className="w-20 md:w-32" />
@@ -40,7 +40,7 @@ const Header = () => {
       <div className="w-[3px] h-[80%] bg-[#f2f3f7]"></div>
 
       {/* Элементы для мобильных устройств */}
-      <div className="flex space-x-6">
+      <div className="flex space-x-1">
 
         {/* Кнопка для открытия меню на мобильных устройствах */}
         <button className="md:hidden text-2xl" onClick={toggleMenu}>
@@ -48,7 +48,7 @@ const Header = () => {
         </button>
 
         {/* Выпадающее меню */}
-        <div className={`md:hidden ${menuOpen ? 'block' : 'hidden'} flex-col items-center w-[80%] bg-white p-5 rounded-[20px] space-y-4 absolute top-30 left-11`}>
+        <div className={`md:hidden ${menuOpen ? 'block' : 'hidden'} flex-col items-center w-[100%] bg-white p-5 rounded-[20px] space-y-4 absolute top-30 left-0`}>
           <nav className="flex flex-col space-y-4">
             <a href="#" className="scheme-dark hover:text-black">Возможности</a>
             <a href="#" className="scheme-dark hover:text-black">Кейсы</a>

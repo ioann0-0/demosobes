@@ -6,8 +6,8 @@ const Block_2 = () => {
         <section className="w-[375px] h-[800px] flex flex-col items-center justify-center gap-[40px]">
             <div className="flex flex-col justify-center items-center text-center gap-[26px]">
                 <div className='md:w-[714px]'>
-                    <p className="text-[21px] md:text-[24px] font-[500] md:font-[600] text-[#191A1E]">Первый AI-сервис</p>
-                    <p className="text-[28px] md:text-[48px] font-[800] text-[#191A1E]">двухуровневого скрининга</p>
+                    <p className="text-[21px] md:text-[24px] font-[600] text-[36px] font-inter md:font-[600] text-[36px] font-inter text-[#191A1E]">Первый AI-сервис</p>
+                    <p className="text-[28px] md:text-[48px] font-[600] text-[36px] font-inter">двухуровневого скрининга</p>
                 </div>
                 <p className="text-[16px] md:text-[18px] md:w-[532px] font-[400] text-[#667085]">
                     Мы единственная компания в Казахстане, которая успешно запустила

@@ -4,10 +4,10 @@ import women_and_robat from '../assets/women_and_robat.png';
 
 const Hero = () => {
   return (
-    <section className=" pt-14 pb-20 px-6 justify-between md:px-12 relative ">
+    <section className=" pt-38 pb-20 px-6 justify-between md:px-12 relative ">
       
       <div className="text-center ">
-        <h2 className="text-[21px] md:text-[36px] font-medium font-inter text-gray-800">
+        <h2 className="text-[21px] md:text-[36px] font-[600] text-[25px] font-inter">
           Выигрывайте конкуренцию<br />за лучших кандидатов
         </h2>
       </div>

@@ -51,7 +51,7 @@ const CardSlider = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const cardWidth = 330;
-  const gap = window.innerWidth <= 768 ? 24 : 130; 
+  const gap = window.innerWidth <= 768 ? 24 : 130; // Уменьшаем gap на мобильных
   const translateX = -(currentIndex * (cardWidth + gap));
 
   const handlePrev = () => {
@@ -76,7 +76,7 @@ const CardSlider = () => {
         </button>
       </div>
 
-      <div className='flex flex-col md:w-[600px] h-[530px] relative overflow-hidden'>
+      <div className='flex flex-col md:w-[600px] h-[550px] relative overflow-hidden'>
         <div
           className='flex transition-transform duration-500 ease-in-out gap-[24px]'
           style={{
@@ -110,7 +110,7 @@ const CardSlider = () => {
           ))}
         </div>
 
-        <div className='flex justify-end md:justify-center mt-[24px]'>
+        <div className='flex justify-end md:justify-center h-auto mt-[24px]'>
           <div className='flex w-[106px] md:w-[106px] h-[57px] md:h-[57px] bg-[#EAECF2] gap-[8px] p-[8px] rounded-[30px]'>
             <button
               onClick={handlePrev}

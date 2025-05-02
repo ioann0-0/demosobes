@@ -47,7 +47,7 @@ const cards = [
   },
 ];
 
-const CardSlider = () => {
+const CardSlider = ({ openForm }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const cardWidth = 330;
@@ -71,7 +71,7 @@ const CardSlider = () => {
         <p className='text-[28px] md:text-[48px] text-[#191A1E] font-[800]'>
           Результаты наших клиентов
         </p>
-        <button className='hidden md:block w-[155px] h-[70px] bg-[#090A0D] text-[18px] text-[#FFFFFF] font-[500] px-[24px] rounded-[24px]'>
+        <button onClick={openForm} className='hidden md:flex w-[155px] h-[70px] bg-[#090A0D] text-[16px] text-[#FFFFFF] font-[500] p-[24px] rounded-[24px] items-center justify-center'>
           Хочу так же
         </button>
       </div>

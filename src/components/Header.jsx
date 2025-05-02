@@ -12,13 +12,13 @@ import letterIcon from '../assets/icons/letterIcon.svg';
 import mapIcon from '../assets/icons/mapIcon.svg';
 
 
-const Header = () => {
+const Header = ({ openForm }) => {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const toggleMenu = () => setMenuOpen(!menuOpen);
 
   return (
-    <header tabIndex="-1" className="md: fixed left-1/2 transform -translate-x-1/2 mt-4 left-0 w-[80%] md:w-[60%]  h-24 z-50 bg-white px-10 py-5 flex justify-between items-center rounded-[20px]">
+    <header tabIndex="-1" className="fixed left-1/2 transform -translate-x-1/2 mt-4 w-[95%] sm:w-[90%] md:w-[60%] h-24 z-50 bg-white px-10 py-5 flex justify-between items-center rounded-[20px]">  
       {/* Логотип */}
       <a href='' >
         <img src={logoSoBes} alt="Logo" className="w-20 md:w-32" />
@@ -34,7 +34,7 @@ const Header = () => {
 
       
       <a href='' className='md:hidden block'>
-          <img className='' src={Button_HR} alt="Button HR" />
+          <img className='w-[41px] h-[41px]' src={Button_HR} alt="Button HR" />
       </a>
       {/* Разделитель на больших экранах */}
       <div className="w-[3px] h-[80%] bg-[#f2f3f7]"></div>
@@ -86,15 +86,14 @@ const Header = () => {
           </nav>
         </div>
 
-
         {/* Кнопки для больших экранов */}
         <div className="hidden md:flex space-x-6">
-          <button className="text-gray-700">Войти как HR</button>
-          <button className="bg-black text-white px-3 py-2 rounded-[12px] hover:bg-black-600 transition">
+          <a href='#' className="text-gray-700 flex items-center ">Войти как HR</a>
+          <button onClick={ openForm } className="bg-black text-white px-3 py-2 rounded-[12px] hover:bg-black-600 transition">
             Получить консультацию
           </button>
           <a href=''>
-            <img className='' src={Button_HR} alt="Button HR" />
+            <img className='w-[41px] h-[41px]' src={Button_HR} alt="Button HR" />
           </a>
         </div>
       </div>

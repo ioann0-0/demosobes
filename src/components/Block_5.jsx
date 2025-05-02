@@ -2,20 +2,20 @@
 import flesh from '../assets/icons/flash.png'
 import shield from '../assets/icons/shield.png'
 
-const Block_5 = () => {
+const Block_5 = ({ openForm }) => {
     return (
-        <section className='flex flex-col w-[343px] md:w-[1080px] h-[1048px] gap-[16px] items-center mb-[180px]'>
+        <section className='flex flex-col w-[343px] md:w-[1080px] h-[1048px] md:h-[787px] gap-[16px] items-center mb-[180px]'>
             <div>
-                <div className='flex flex-col items-center text-center justify-center gap-[16px]'>
+                <div className='flex flex-col items-center text-center justify-center gap-[16px] mb-[40px] md:mb-[56px]'>
                     <p className='text-[28px] md:text-[48px] text-[#191A1E] font-[800]'>Всего за 1 день</p>
                     <p className='text-[21px] md:text-[24px] text-[#191A1E] font-[600] w-[303px] md:w-[100%]'>внедрение системы и полная настройка </p>
                 </div>
-                <div className='flex flex-col-reverse md:flex-row md:items-center justify-between w-[343px] md:w-[1080px] h-[609px] md:h-[370px] p-[14px] md:p-[26px] rounded-[24px] md:rounded-[32px] bg-[#FFFFFF] overflow-hidden'>
+                <div className='flex flex-col-reverse md:flex-row md:items-center justify-between w-[343px] md:w-[1080px] h-[609px] md:h-[370px] p-[14px] md:p-[28px] rounded-[24px] md:rounded-[32px] bg-[#FFFFFF] overflow-hidden'>
                     <div className="flex flex-col gap-[20px] px-[10px] md:w-[385px]">
                         <p className="text-[#191A1E] text-[16px] md:text-[21px] font-[700]">Персональный менеджер</p>
                         <p className="text-[#667085] text-[14px] md:text-[16px] font-[400]">Ваш персональный менеджер поможет с настройкой системы и ответит на все вопросы.
                             Он проведет вас через все этапы, разберет сложные моменты и обеспечит комфортную работу с платформой.</p>
-                        <button className="w-[295px] md:w-[192px] h-[51px] rounded-[15px] border-[1px] border-[#EAECF0] text-[#090A0D] text-[16px] font-[500]">Получить помощь</button>
+                        <button onClick={openForm} className="w-[295px] md:w-[192px] h-[50px] rounded-[15px] border-[3px] border-[#EAECF0] text-[#090A0D] text-[18px] font-[500] flex items-center justify-center">Получить помощь</button>
                     </div>
 
                     <div className='flex flex-col-reverse '>
@@ -46,7 +46,7 @@ const Block_5 = () => {
                 <div className='flex flex-col justify-center w-[343px] md:w-[532px] h-[195px] md:h-[242px] p-[24px] md:p-[44px] rounded-[24px] md:rounded-[32px] gap-[24px] bg-[#FFFFFF]'>
                     <img className='w-[45px] h-[45px]' src={shield} alt="shield" />
                     <p className='text-[#191A1E] text-[16px] md:text-[21px] font-[700]'>Безопасность данных</p>
-                    <p className='text-[#667085] text-[14px] md:text-[16px] font-[400]'>Серверы SoBes находятся в Казахстане, соблюдены все требования закона РК о персональных данных</p>
+                    <p className='text-[#667085] text-[14px] md:text-[16px] font-[400]'>Серверы SoBes находятся в Казахстане, соблюдены все требования закона РК о <a href='#'>персональных данных</a></p>
                 </div>
             </div>
         </section>

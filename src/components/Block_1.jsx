@@ -8,7 +8,7 @@ import hands from '../assets/icons/hands.png'
 import smile from '../assets/icons/smile.png'
 import time from '../assets/icons/time.png'
 
-const Block_1 = () => {
+const Block_1 = ({ openForm }) => {
     return(
         <section className="flex flex-col items-center w-[375px] md:w-[1080px] h-[1100px] md:h-[594px]">
             <div className="flex flex-row flex-wrap justify-center gap-[10px]">
@@ -89,7 +89,7 @@ const Block_1 = () => {
                 </div>
             </div>
             <div className='hidden md:flex justify-center'>
-                <button className='text-[18px] text-[#FFFFFF] font-[500] w-[182px] h-[70px] p-[24px] rounded-[24px] mt-[40px] bg-[#090A0D]'>Узнать больше</button>
+                <button onClick={ openForm } className='text-[18px] text-[#FFFFFF] font-[500] w-[182px] h-[70px] p-[24px] rounded-[24px] mt-[40px] bg-[#090A0D] flex items-center justify-center'>Узнать больше</button>
             </div>
         </section>
     );

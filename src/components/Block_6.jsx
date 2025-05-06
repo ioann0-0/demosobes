@@ -30,7 +30,7 @@ const Block_6 = ({ openForm }) => {
                     </div>
                 </div>
             </div>
-            <button onClick={openForm} className='w-[343px] h-[49px] rounded-[16px] p-[16px] text-center text-[14px] text-[#fff] font-[500] bg-[#090A0D]'>Получить консультацию</button>
+            <button onClick={openForm} className='w-[343px] h-[49px] rounded-[16px] p-[16px] text-center text-[14px] text-[#fff] font-[500] bg-[#090A0D] hover:opacity-65 transition'>Получить консультацию</button>
         </section>
     )
 }

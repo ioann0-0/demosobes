@@ -15,7 +15,7 @@ const Block_5 = ({ openForm }) => {
                         <p className="text-[#191A1E] text-[16px] md:text-[21px] font-[700]">Персональный менеджер</p>
                         <p className="text-[#667085] text-[14px] md:text-[16px] font-[400]">Ваш персональный менеджер поможет с настройкой системы и ответит на все вопросы.
                             Он проведет вас через все этапы, разберет сложные моменты и обеспечит комфортную работу с платформой.</p>
-                        <button onClick={openForm} className="w-[295px] md:w-[192px] h-[50px] rounded-[15px] border-[3px] border-[#EAECF0] text-[#090A0D] text-[18px] font-[500] flex items-center justify-center">Получить помощь</button>
+                        <button onClick={openForm} className="w-[295px] md:w-[192px] h-[50px] rounded-[15px] border-[3px] border-[#EAECF0] text-[#090A0D] text-[18px] font-[500] flex items-center justify-center hover:opacity-65 transition">Получить помощь</button>
                     </div>
 
                     <div className='flex flex-col-reverse '>

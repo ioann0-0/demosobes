@@ -6,10 +6,10 @@ const Block_2 = () => {
         <section className="w-[375px] h-[800px] flex flex-col items-center justify-center gap-[40px]">
             <div className="flex flex-col justify-center items-center text-center gap-[26px]">
                 <div className='md:w-[714px]'>
-                    <p className="text-[21px] md:text-[24px] font-[600] font-inter md:font-[600] text-[#191A1E]">Первый AI-сервис</p>
+                    <p className="text-[33px] md:text-[24px] font-[600] font-inter md:font-[600] text-[#191A1E]">Первый AI-сервис</p>
                     <p className="text-[28px] md:text-[48px] font-[600] font-inter">двухуровневого скрининга</p>
                 </div>
-                <p className="text-[16px] md:text-[18px] md:w-[532px] font-[400] text-[#667085]">
+                <p className="text-[18px] md:text-[18px] md:w-[532px] font-[400] text-[#667085]">
                     Мы единственная компания в Казахстане, которая успешно запустила
                      систему двухуровневого скрининга на основе 
                      технологии Machine Learning (машинное обучение)
@@ -41,7 +41,7 @@ const Block_2 = () => {
                     <div className='flex items-center gap-[26px]'>
                         <img className='w-[61px] md:w-[67px] h-auto' src={women1} alt="women1" />
                         <div>
-                            <p className='text-[13px] md:text-[16px] text-[#667085] font-[400] flex items-center justify-center'>Позиция</p>
+                            <p className='text-[13px] md:text-[16px] text-[#667085] font-[400] flex items-center md-justify-center'>Позиция</p>
                             <p className='text-[17px] md:text-[18px] text-[#191A1E] font-[600]'>Менеджер по продажам</p>
                         </div>
                     </div>

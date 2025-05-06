@@ -8,7 +8,7 @@ const Block_4 = ({ openForm }) => {
                 <img className='w-[48px] h-[48px]' src={gear} alt="gear" />
                 <p className='text-[#FFFFFF] text-[21px] md:text-[24px] font-[700] text-center md:text-start md:w-[360px]'>Автоматизируйте подбор персонала уже сегодня!</p>
             </div>
-            <button onClick={openForm} className='w-[295px] md:w-[318px] h-[49px] md:h-[70px] p-[16px] md:p-[24px] rounded-[16px] md:rounded-[24px] text-[#FFFFFF] text-[14px] md:text-[18px] font-[500] text-center bg-[#090A0D]'>Получить консультацию</button>
+            <button onClick={openForm} className='w-[295px] md:w-[318px] h-[49px] md:h-[70px] p-[16px] md:p-[24px] rounded-[16px] md:rounded-[24px] text-[#FFFFFF] text-[14px] md:text-[18px] font-[500] text-center bg-[#090A0D] hover:opacity-65 transition'>Получить консультацию</button>
         </section>
     )
 }

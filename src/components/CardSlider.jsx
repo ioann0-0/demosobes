@@ -71,7 +71,7 @@ const CardSlider = ({ openForm }) => {
         <p className='text-[28px] md:text-[48px] text-[#191A1E] font-[800]'>
           Результаты наших клиентов
         </p>
-        <button onClick={openForm} className='hidden md:flex w-[155px] h-[70px] bg-[#090A0D] text-[16px] text-[#FFFFFF] font-[500] p-[24px] rounded-[24px] items-center justify-center hover:opacity-65 transition'>
+        <button onClick={openForm} className='cursor-pointer hidden md:flex w-[155px] h-[70px] bg-[#090A0D] text-[16px] text-[#FFFFFF] font-[500] p-[24px] rounded-[24px] items-center justify-center'>
           Хочу так же
         </button>
       </div>
@@ -115,14 +115,14 @@ const CardSlider = ({ openForm }) => {
             <button
               onClick={handlePrev}
               disabled={currentIndex === 0}
-              className='flex items-center justify-center w-[41px] h-[41px] bg-[#FFFFFF] rounded-full disabled:opacity-50 hover:bg-gray-100 hover:shadow cursor-pointer transition'
+              className=' cursor-pointer flex items-center justify-center w-[41px] h-[41px] bg-[#FFFFFF] rounded-full disabled:opacity-50'
             >
               <img className='w-[11px] h-auto' src={IconLeft} alt="Left" />
             </button>
             <button
               onClick={handleNext}
               disabled={currentIndex === cards.length - 1}
-              className='flex items-center justify-center w-[41px] h-[41px] bg-[#FFFFFF] rounded-full disabled:opacity-50 hover:bg-gray-100 hover:shadow cursor-pointer transition'
+              className='cursor-pointer flex items-center justify-center w-[41px] h-[41px] bg-[#FFFFFF] rounded-full disabled:opacity-50'
             >
               <img className='w-[11px] h-auto' src={IconRight} alt="Right" />
             </button>

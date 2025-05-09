@@ -32,20 +32,17 @@ const Block_7 = ({ openForm }) => {
         const btn1 = document.getElementById('btn1');
         const btn2 = document.getElementById('btn2');
       
-        // Удаляем оба класса у обеих кнопок перед добавлением нового
         btn1.classList.remove('translate-x-left', 'translate-x-right');
         btn2.classList.remove('translate-x-left', 'translate-x-right');
       
         if (status === 'second') {
-          // Первая уходит влево, вторая приходит на её место
           btn1.classList.add('translate-x-left');
           btn2.classList.add('translate-x-left');
         } else if (status === 'first') {
-          // Обе возвращаются назад
           btn1.classList.add('translate-x-right');
           btn2.classList.add('translate-x-right');
         }
-      };
+    };
     
     const handleClick2 = (img, status, sectionId) => {
         setImageSrc2(img);
@@ -54,16 +51,13 @@ const Block_7 = ({ openForm }) => {
         const btn3 = document.getElementById('btn3');
         const btn4 = document.getElementById('btn4');
       
-        // Удаляем оба класса у обеих кнопок перед добавлением нового
         btn3.classList.remove('translate-x-left_2', 'translate-x-right_2');
         btn4.classList.remove('translate-x-left_2', 'translate-x-right_2');
       
         if (status === 'second') {
-          // Первая уходит влево, вторая приходит на её место
           btn3.classList.add('translate-x-left_2');
           btn4.classList.add('translate-x-left_2');
         } else if (status === 'first') {
-          // Обе возвращаются назад
           btn3.classList.add('translate-x-right_2');
           btn4.classList.add('translate-x-right_2');
         }
@@ -84,14 +78,40 @@ const Block_7 = ({ openForm }) => {
         }));
     };
 
+    const handleLinkClick = (e, index, href) => {
+        e.preventDefault();
+        setActiveIndex(index);
+        
+        const targetId = href.substring(1); // Убираем # из href
+        const targetElement = document.getElementById(targetId);
+        if (targetElement) {
+            const headerHeight = 96; // Высота header (h-24 = 96px)
+            const headerTopMargin = 16; // mt-4 = 16px
+            const stickyBlockOffset = 16; // Дополнительный отступ между header и "Решения SoBes"
+            const stickyBlockHeight = 121; // Высота блока "Решения SoBes" (заголовок + кнопки + gap)
+            const sectionOffset = 8; // Уменьшенный отступ между фиксированным блоком и секцией
+            const totalOffset = headerHeight + headerTopMargin + stickyBlockOffset + stickyBlockHeight + sectionOffset;
+            
+            const elementPosition = targetElement.getBoundingClientRect().top + window.scrollY;
+            const offsetPosition = elementPosition - totalOffset;
+
+            window.scrollTo({
+                top: offsetPosition,
+                behavior: 'smooth',
+            });
+        }
+    };
+
     return (
-        <section className="flex flex-col w-[343px] md:w-[1080px] h-auto md:h-[3258px] pb-[20px]">
-            <div className="flex flex-col gap-[24px] md:mb-[57px]">
+        <section className="flex flex-col w-[343px] md:w-[1080px] h-auto md:h-[3258px] pb-[20px] mx-auto">
+            <div className="flex flex-col gap-[24px] md:sticky md:top-[112px] md:mt-[16px] md:z-10 md:bg-[#f2f3f7]">
                 <p className="text-[28px] md:text-[48px] font-[800] mb-[40px] md:mb-[0] text-[#191A1E]">Решения SoBes</p>
                 <div className="hidden md:flex w-[1080px] h-[49px] justify-between">
                     {links.map((link, index) => (
-                        <a key={link.id} href={link.href}
-                            onClick={() => setActiveIndex(index)}
+                        <a 
+                            key={link.id} 
+                            href={link.href}
+                            onClick={(e) => handleLinkClick(e, index, link.href)}
                             className={`w-[209px] h-[49px] px-[24px] py-[16px] text-[14px] rounded-[56px] text-center ${
                                 activeIndex === index ? "bg-[#1F1F1F] text-[#FFFFFF]" : "bg-[] text-[#191A1E]"
                             }`}>
@@ -101,7 +121,7 @@ const Block_7 = ({ openForm }) => {
                 </div>
             </div>
 
-            <div className="w-full">
+            <div className="w-full md:pt-[60px]">
                 <div className="flex flex-col gap-[18px]">
                     <div>
                         <button
@@ -129,7 +149,7 @@ const Block_7 = ({ openForm }) => {
                                     <button
                                         onClick={() => handleClick1(img2, 'second', 'section1')}
                                         id="btn2"
-                                        className="py-[8px] px-[20px] rounded-[41px] border-[1px] border-[#E4E6F0] relative overflow-hidden bg-white group whitespace-nowrap shrink-0"  >
+                                        className="py-[8px] px-[20px] rounded-[41px] border-[1px] border-[#E4E6F0] relative overflow-hidden bg-white group whitespace-nowrap shrink-0">
                                         <span className={`relative text-[14px] font-[600] z-10 ${activeButtons['section1'] === 'second' ? 'text-[#191A1E]' : 'text-[#667085]'}`}>Ответы на любые вопросы</span>
                                         <span className="absolute left-0 top-0 h-full w-0 bg-[#F2F3F7] transition-all duration-500 group-hover:w-full"></span>
                                     </button>
@@ -169,7 +189,7 @@ const Block_7 = ({ openForm }) => {
                         {openSections['section3'] && (
                             <div className='flex flex-col gap-[24px] w-[343px] px-[24px] pb-[24px] bg-[#fff] rounded-b-[24px] overflow-hidden flex-nowrap'>
                                 <div className="flex flex-col gap-[16px]">
-                                    <p className="text-[16px] text-[#191A1E] font-[700]">Видео-интервью с помощью искуственного интеллекта</p>
+                                    <p className="text-[16px] text-[#191A1E] font-[700]">Видео-интервью с помощью искусственного интеллекта</p>
                                     <p className="text-[14px] text-[#667085] font-[400]">ИИ анализирует видео-интервью, аудио-ответы, загруженные документы и тесты, помогая объективно оценить квалификацию соискателей</p>
                                 </div>
                                 <img src={CRM_2} alt="Картинка" className="w-full rounded-[24px]" />

@@ -78,7 +78,7 @@ const Block_1 = ({ openForm }) => {
                         <p className='text-[16px] md:text-[21px] font-[700]'>8 из 10 кандидатов</p>
                         <p className='text-[12px] md:text-[16px] font-[400]'>довольны ботом</p>
                     </div>
-                    <img className='w-[50px] md:w-[46px] h-auto' src={smile} alt="smile" />
+                    <img className='w-[45] h-[45px] md:w-[46px] md:h-[46px]' src={smile} alt="smile" />
                 </div>
                 <div className='flex flex-row items-center justify-between w-[327px] md:w-[372px] h-[123px] md:h-[119px] p-[24px] md:p-[32px] bg-[#FFFFFF] rounded-[24px] md:rounded-[32px]'>
                     <div>
@@ -89,7 +89,7 @@ const Block_1 = ({ openForm }) => {
                 </div>
             </div>
             <div className='hidden md:flex justify-center'>
-                <button onClick={ openForm } className='text-[18px] text-[#FFFFFF] font-[500] w-[182px] h-[70px] p-[24px] rounded-[24px] mt-[40px] bg-[#090A0D] flex items-center justify-center hover:opacity-65 transition'>Узнать больше</button>
+                <button onClick={ openForm } className='text-[18px] text-[#FFFFFF] font-[500] w-[182px] h-[70px] p-[24px] rounded-[24px] mt-[40px] bg-[#090A0D] flex items-center justify-center cursor-pointer'>Узнать больше</button>
             </div>
         </section>
     );

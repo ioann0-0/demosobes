@@ -11,3 +11,29 @@
 html {
     scroll-behavior: smooth;
   }
+
+  body{
+    overflow-x: hidden;
+}
+/* Для плавного сдвига кнопок */
+/* Для плавного сдвига кнопок */
+.translate-x-left {
+    transform: translateX(-200px); /* Сдвиг влево */
+    transition: transform 0.5s ease-in-out;
+}
+  
+.translate-x-right {
+    transform: translateX(0px); /* Сдвиг вправо */
+    transition: transform 0.5s ease-in-out;
+}
+
+.translate-x-left_2 {
+    transform: translateX(-20px); /* Сдвиг влево */
+    transition: transform 0.5s ease-in-out;
+}
+  
+.translate-x-right_2 {
+    transform: translateX(0px); /* Сдвиг вправо */
+    transition: transform 0.5s ease-in-out;
+}
+  

@@ -5,8 +5,12 @@ import Block_4 from './components/Block_4'
 import Block_5 from './components/Block_5'
 import Block_6 from './components/Block_6'
 import Block_7 from './components/Block_7'
+import Block_8 from './components/Block_8'
+import Block_9 from './components/Block_9'
+import Footer from './components/Footer'
 import LandingForm from './components/LandingForm'
 import CardSlider from './components/CardSlider'
+import VideoSlider from './components/VideoSlider'
 import Header from './components/Header'
 import Hero from './components/Hero'
 
@@ -27,6 +31,10 @@ function App() {
       <Block_5 openForm={openForm}/>
       <Block_6 openForm={openForm}/>
       <Block_7 openForm={openForm}/>
+      <Block_8 />
+      <Block_9 openForm={openForm} />
+      <VideoSlider />
+      <Footer />
       <LandingForm isOpen={isModalOpen} onClose={closeForm}/>
     </div>
 

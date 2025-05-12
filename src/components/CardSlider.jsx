@@ -32,7 +32,7 @@ const cards = [
     personPosition: 'HR-менеджер',
     avatar: NargizAvatar,
     result: '1 000+',
-    resultText: 'специалистов нанято ',
+    resultText: 'специалистов нанято',
   },
   {
     id: 2,
@@ -51,22 +51,21 @@ const CardSlider = ({ openForm }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const cardWidth = 330;
-  const gap = window.innerWidth <= 768 ? 24 : 130; // Уменьшаем gap на мобильных
-  const translateX = -(currentIndex * (cardWidth + gap));
+  const peekWidth = 220; // Показываем половину следующей карточки
+  const gap = window.innerWidth <= 768 ? 24 : 130;
+  const translateX = -(currentIndex * (cardWidth + gap - peekWidth));
 
   const handlePrev = () => {
     setCurrentIndex((prev) => Math.max(prev - 1, 0));
   };
 
   const handleNext = () => {
-    setCurrentIndex((prev) =>
-      Math.min(prev + 1, cards.length - 1)
-    );
+    setCurrentIndex((prev) => Math.min(prev + 1, cards.length - 1));
   };
 
   return (
     <section className='flex flex-col md:flex-row w-[343px] md:w-[1080px] h-[750px] md:h-[560px] gap-[40px] md:gap-[107px] mt-[75px] md:mt-[160px] overflow-visible'>
-      <div className='flex flex-col gap-[40px] '>
+      <div className='flex flex-col gap-[40px]'>
         <img className='w-[241px] md:w-[265px] h-auto' src={LogosComps} alt="LogosComps" />
         <p className='text-[28px] md:text-[48px] text-[#191A1E] font-[800]'>
           Результаты наших клиентов
@@ -76,7 +75,10 @@ const CardSlider = ({ openForm }) => {
         </button>
       </div>
 
-      <div className='flex flex-col md:w-[600px] h-[550px] relative overflow-hidden'>
+      <div
+        className='flex flex-col h-[550px] relative overflow-hidden'
+        style={{ width: `${cardWidth + peekWidth}px` }}
+      >
         <div
           className='flex transition-transform duration-500 ease-in-out gap-[24px]'
           style={{

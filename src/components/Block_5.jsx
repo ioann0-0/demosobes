@@ -46,7 +46,7 @@ const Block_5 = ({ openForm }) => {
                 <div className='flex flex-col justify-center w-[343px] md:w-[532px] h-[195px] md:h-[242px] p-[24px] md:p-[44px] rounded-[24px] md:rounded-[32px] gap-[24px] bg-[#FFFFFF]'>
                     <img className='w-[45px] h-[45px]' src={shield} alt="shield" />
                     <p className='text-[#191A1E] text-[16px] md:text-[21px] font-[700]'>Безопасность данных</p>
-                    <p className='text-[#667085] text-[14px] md:text-[16px] font-[400]'>Серверы SoBes находятся в Казахстане, соблюдены все требования закона РК о <a href='#' className='cursor-pointer'>персональных данных</a></p>
+                    <p className='text-[#667085] text-[14px] md:text-[16px] font-[400]'>Серверы SoBes находятся в Казахстане, соблюдены все требования закона РК о <a href='https://www.google.kz/?hl=ru' className='cursor-pointer'>персональных данных</a></p>
                 </div>
             </div>
         </section>

@@ -35,7 +35,8 @@ const VideoSlider = () => {
   };
 
   return (
-    <section className="flex flex-col items-center justify-center md:flex-row md:w-[1537px] w-[343px] mx-auto md:ml-[479px] px-4 gap-[40px] md:gap-[198px]">
+    <div className='flex items-center justify-center md:ml-[320px]'>
+      <section className="flex flex-col items-center justify-center md:flex-row md:w-[1537px] w-[343px] gap-[40px] md:gap-[198px]">
       {/* Текст */}
       <div className="flex flex-col justify-center w-[343px] md:w-[600px] gap-[20px]">
         <p className="text-[28px] md:text-[48px] text-[#191A1E] font-[800]">Результаты, которые вдохновляют</p>
@@ -46,7 +47,7 @@ const VideoSlider = () => {
       <div className="flex flex-col items-center">
         {/* Слайдер */}
         <div
-          className="relative overflow-hidden w-[400px] md:w-[500px]"
+          className="relative overflow-hidden w-[400px] md:w-[600px]"
         >
           <div
             className="flex transition-transform duration-500 ease-in-out"
@@ -83,7 +84,7 @@ const VideoSlider = () => {
           <button
             onClick={handlePrev}
             disabled={currentIndex === 0}
-            className="flex items-center justify-center w-[41px] h-[41px] bg-white rounded-full disabled:opacity-50 disabled:cursor-not-allowed"
+            className="cursor-pointer flex items-center justify-center w-[41px] h-[41px] bg-white rounded-full disabled:opacity-50 "
           >
             <img className="w-[11px]" src={IconLeft} alt="Left" />
           </button>
@@ -91,13 +92,15 @@ const VideoSlider = () => {
           <button
             onClick={handleNext}
             disabled={currentIndex === videos.length - 1}
-            className="flex items-center justify-center w-[41px] h-[41px] bg-white rounded-full disabled:opacity-50 disabled:cursor-not-allowed"
+            className="cursor-pointer flex items-center justify-center w-[41px] h-[41px] bg-white rounded-full disabled:opacity-50 "
           >
             <img className="w-[11px]" src={IconRight} alt="Right" />
           </button>
         </div>
       </div>
     </section>
+    </div>
+    
   );
 };
 

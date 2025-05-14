@@ -32,7 +32,7 @@ const cards = [
     personPosition: 'HR-менеджер',
     avatar: NargizAvatar,
     result: '1 000+',
-    resultText: 'специалистов нанято',
+    resultText: 'специалистов нанято ',
   },
   {
     id: 2,
@@ -51,34 +51,32 @@ const CardSlider = ({ openForm }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const cardWidth = 330;
-  const peekWidth = 220; // Показываем половину следующей карточки
-  const gap = window.innerWidth <= 768 ? 24 : 130;
-  const translateX = -(currentIndex * (cardWidth + gap - peekWidth));
+  const gap = window.innerWidth <= 768 ? 24 : 130; // Уменьшаем gap на мобильных
+  const translateX = -(currentIndex * (cardWidth + gap));
 
   const handlePrev = () => {
     setCurrentIndex((prev) => Math.max(prev - 1, 0));
   };
 
   const handleNext = () => {
-    setCurrentIndex((prev) => Math.min(prev + 1, cards.length - 1));
+    setCurrentIndex((prev) =>
+      Math.min(prev + 1, cards.length - 1)
+    );
   };
 
   return (
-    <section className='flex flex-col md:flex-row w-[343px] md:w-[1080px] h-[750px] md:h-[560px] gap-[40px] md:gap-[107px] mt-[75px] md:mt-[160px] overflow-visible'>
-      <div className='flex flex-col gap-[40px]'>
+    <section className='flex flex-col md:flex-row w-[343px] md:w-[1537px] h-[750px] md:h-[560px] gap-[40px] md:gap-[107px] mt-[75px] md:mt-[160px] md:ml-[440px] overflow-visible'>
+      <div className='flex flex-col gap-[40px] '>
         <img className='w-[241px] md:w-[265px] h-auto' src={LogosComps} alt="LogosComps" />
         <p className='text-[28px] md:text-[48px] text-[#191A1E] font-[800]'>
-          Результаты наших клиентов
+          Результаты наших<br /> клиентов
         </p>
         <button onClick={openForm} className='cursor-pointer hidden md:flex w-[155px] h-[70px] bg-[#090A0D] text-[16px] text-[#FFFFFF] font-[500] p-[24px] rounded-[24px] items-center justify-center'>
           Хочу так же
         </button>
       </div>
 
-      <div
-        className='flex flex-col h-[550px] relative overflow-hidden'
-        style={{ width: `${cardWidth + peekWidth}px` }}
-      >
+      <div className='flex flex-col md:w-[800px] h-[550px] relative overflow-hidden'>
         <div
           className='flex transition-transform duration-500 ease-in-out gap-[24px]'
           style={{
@@ -112,12 +110,12 @@ const CardSlider = ({ openForm }) => {
           ))}
         </div>
 
-        <div className='flex justify-end md:justify-center h-auto mt-[24px]'>
+        <div className='flex justify-end md:justify-start md:ml-[167.5px] h-auto mt-[24px]'>
           <div className='flex w-[106px] md:w-[106px] h-[57px] md:h-[57px] bg-[#EAECF2] gap-[8px] p-[8px] rounded-[30px]'>
             <button
               onClick={handlePrev}
               disabled={currentIndex === 0}
-              className=' cursor-pointer flex items-center justify-center w-[41px] h-[41px] bg-[#FFFFFF] rounded-full disabled:opacity-50'
+              className='cursor-pointer flex items-center justify-center w-[41px] h-[41px] bg-[#FFFFFF] rounded-full disabled:opacity-50'
             >
               <img className='w-[11px] h-auto' src={IconLeft} alt="Left" />
             </button>

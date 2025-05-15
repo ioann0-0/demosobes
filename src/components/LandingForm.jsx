@@ -72,23 +72,24 @@ const LandingForm = ({ isOpen, onClose }) => {
             onClick={onClose}
         >
             <div
-                className="flex flex-col w-[430px] md:w-[468px] h-[1000px] md:h-auto gap-[24px] md:rounded-[24px] bg-[#fff] shadow-lg p-6"
+                className="flex flex-col w-[430px] md:w-[468px] h-[1000px] md:h-auto gap-[24px] md:px-[32px] md:rounded-[24px] bg-[#fff] shadow-lg p-6"
                 onClick={(e) => e.stopPropagation()}
             >
                 {/* Кнопка закрытия */}
                 <div className='flex justify-end '>
                     <button
                         onClick={onClose}
-                        className="w-[34px] h-[34xp]"
+                        className="w-[34px] h-[34xp] md:mr-[-20px] md:mt-[-15px]"
                         aria-label="Закрыть"
                     >
                         <img src={ButtonClose} alt="ButtonClose" />
                     </button>
                 </div>
-
+                <div className='flex flex-col gap-[16px] items-center justify-center md:mt-[-15px]'>
                 <p className='text-center md:text-left text-[21px] font-[600] text-[#191A1E]'>Получить бесплатную консультацию</p>
                 <p className='md:hidden text-center text-[14px] font-[400] text-[#667085]'>Укажите ваши контакты, и наш менеджер ответит вам в течение дня.</p>
                 <p className='hidden md:flex text-center text-[14px] font-[400] text-[#667085]'>Оставьте заявку и мы свяжемся с вами в течение дня.</p>
+                </div>
 
                 <form onSubmit={handleSubmit} className="flex flex-col gap-4 w-full">
                     <div className='flex flex-col'>
@@ -146,20 +147,20 @@ const LandingForm = ({ isOpen, onClose }) => {
                     <div className='flex flex-wrap gap-[12px]'>
                         <button
                             type="submit"
-                            className="flex items-center justify-center w-full md:w-[258px] bg-[#fff] text-[#090A0D] text-[16px] p-3 rounded-[12px] border-[1px] border-[#EAECF0]"
+                            className=" cursor-pointer flex items-center justify-center w-full md:w-[258px] bg-[#fff] text-[#090A0D] text-[16px] p-3 rounded-[12px] border-[1px] border-[#EAECF0]"
                         >
                             <img className='w-[20px] h-[20px] mr-[10px]' src={Group} alt="" />
                             Написать на WhatsApp
                         </button>
                         <button
                             type="submit"
-                            className="md:hidden w-full md:w-[134px] bg-[#090A0D] text-[#fff] text-[16px] p-3 rounded-[12px]"
+                            className="cursor-pointer md:hidden w-full md:w-[134px] bg-[#090A0D] text-[#fff] text-[16px] p-3 rounded-[12px]"
                         >
                             Получить консультацию
                         </button>
                         <button
                             type="submit"
-                            className="hidden md:flex items-center justify-center w-[134px] bg-[#090A0D] text-[#fff] text-[16px] p-3 rounded-[12px]"
+                            className="cursor-pointer hidden md:flex items-center justify-center w-[134px] bg-[#090A0D] text-[#fff] text-[16px] p-3 rounded-[12px]"
                         >
                             Отправить
                         </button>

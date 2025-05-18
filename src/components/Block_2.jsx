@@ -41,8 +41,8 @@ const Block_2 = () => {
                     <div className='flex items-center gap-[26px]'>
                         <img className='w-[61px] md:w-[67px] h-auto' src={women1} alt="women1" />
                         <div>
-                            <p className='text-[13px] md:text-[16px] text-[#667085] font-[400] flex items-center justify-center'>Позиция</p>
-                            <p className='text-[17px] md:text-[18px] text-[#191A1E] font-[600]'>Менеджер по продажам</p>
+                            <p className='text-[13px] md:text-[16px] text-[#667085] font-[400] flex items-center'>Позиция</p>
+                            <p className='text-[18px] md:text-[18px] text-[#191A1E] font-[600]'>Менеджер по продажам</p>
                         </div>
                     </div>
                     <div className='flex flex-col gap-[13px]'>

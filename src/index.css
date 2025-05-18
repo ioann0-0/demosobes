@@ -4,16 +4,14 @@
 @tailwind utilities;
 
 
-html{
-    font-family: 'Inter', sans-serif;
-  }
-
 html {
+    font-family: 'Inter', sans-serif;
     scroll-behavior: smooth;
   }
-
-  body{
+body {
     overflow-x: hidden;
+    font-family: 'Inter', sans-serif;
+      
 }
 /* Для плавного сдвига кнопок */
 /* Для плавного сдвига кнопок */

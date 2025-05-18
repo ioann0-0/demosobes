@@ -11,8 +11,8 @@ const Footer = () => {
                 style={{
                     background: 'radial-gradient(130.93% 130.16% at 14.19% 135.53%, #98F480 25.85%, #31D887 28.61%, #2A2E3B 70.12%, #191A1E 100%)',
                   }}>
-                    <img className='w-[221.14px] h-auto mt-[-50px] md:ml-[235px] md:mt-[-80px]' src={funPeople} alt="funPeople" />
-                    <p className='text-[28px] md:text-[36px] text-[#fff] font-[700]'>HR будущего начинается c SoBes!</p>
+                    <img className='w-[221.14px] h-auto mt-[-50px] md:ml-[235px] md:mt-[-110px]' src={funPeople} alt="funPeople" />
+                    <p className='text-[28px] md:text-[36px] text-[#fff] font-[700] md:mt-[-30px]'>HR будущего начинается c SoBes!</p>
                     <p className='text-[14px] md:text-[16px] text-[#fff] font-[400]'>Единственный сервис в Казахстане для проведения автоматизированных онлайн - собеседований</p>
                     <button className='w-[295px] md:w-[153px] h-[51px] rounded-[16px] bg-[#090A0D] text-[16px] text-[#fff] font-[500] p-[10px] cursor-pointer'>Войти как HR</button>
                 </div>

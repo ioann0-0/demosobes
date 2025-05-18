@@ -72,7 +72,7 @@ const LandingForm = ({ isOpen, onClose }) => {
             onClick={onClose}
         >
             <div
-                className="flex flex-col w-[430px] md:w-[468px] h-[1000px] md:h-auto gap-[24px] md:px-[32px] md:rounded-[24px] bg-[#fff] shadow-lg p-6"
+                className="flex flex-col w-[430px] md:w-[468px] h-[1000px] md:h-auto gap-[24px] md:px-[32px] md:rounded-[24px] bg-[#fff] shadow-lg p-6 md:mt-[85px]"
                 onClick={(e) => e.stopPropagation()}
             >
                 {/* Кнопка закрытия */}

@@ -13,7 +13,7 @@ const Block_8 = () => {
                     <div className='flex flex-col gap-[24px]'>
                         <div className='flex flex-col md:flex-row md:items-center gap-[16px]'>
                             <img className='w-[48px] h-[48px]' src={Halyk_bank_logo} alt="Halyk_bank_logo" />
-                            <p className='text-[16px] md:text-[21px] text-[#191A1E] font-[700]'>HR отдел Halyk bank</p>
+                            <p className='text-[16px] md:text-[21px] text-[#191A1E] font-[700]'>HR отдел Halyk Bank</p>
                         </div>
                         <p className='text-[14px] md:text-[16px] text-[#667085] md:text-[#191A1E] font-[400]'>Благодаря работе с SoBes трансформировали и автоматизировали процессы найма, за счет чего конверсия подбора сотрудников для массовых позиций улучшилась на 48%. SoBes стал частью нашего масштабного проекта по эволюции в подборе персонала.</p>
                     </div>

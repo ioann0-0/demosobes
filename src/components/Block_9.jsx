@@ -7,7 +7,7 @@ const Block_9 = ({ openForm }) => {
                 <img className='w-[48px] h-[48px]' src={hands} alt="hands" />
                     <p className='text-[#FFFFFF] text-[21px] md:text-[24px] font-[700] text-center md:text-start md:w-[487px]'>Присоединяйтесь к 50+ компаниям, которые уже экономят время с SoBes!</p>
             </div>
-            <button onClick={openForm} className='w-[295px] md:w-[318px] h-[49px] md:h-[70px] p-[16px] md:p-[24px] rounded-[16px] md:rounded-[24px] text-[#FFFFFF] text-[14px] md:text-[18px] font-[500] text-center bg-[#090A0D] cursor-pointer'>Получить консультацию</button>
+            <button onClick={openForm} className='cursor-pointer w-[295px] md:w-[318px] h-[49px] md:h-[70px] p-[16px] md:p-[24px] rounded-[16px] md:rounded-[24px] text-[#FFFFFF] text-[14px] md:text-[18px] font-[500] text-center bg-[#090A0D]'>Получить консультацию</button>
         </section>
     )
 }

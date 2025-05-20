@@ -15,7 +15,9 @@ import CRM_2 from '../assets/CRM_2.png';
 import upAcardion from '../assets/upAcardion.png';
 import downAcardion from '../assets/downAcardion.png';
 
-const Block_7 = ({ openForm }) => {
+
+
+const Block_7 = ({ openForm  }) => {
     const [activeIndex, setActiveIndex] = useState(0);
     const [openSections, setOpenSections] = useState({
         section1: true,
@@ -103,24 +105,31 @@ const Block_7 = ({ openForm }) => {
     }
 
     return (
-        <section className="flex flex-col w-[343px] md:w-[1080px] h-auto md:h-[3300px] pb-[20px]">
-            <div className="flex flex-col gap-[24px] md:mb-[57px]">
-                <p className="text-[28px] md:text-[48px] font-[800] mb-[40px] md:mb-[0] text-[#191A1E]">Решения SoBes</p>
+        <section className="relative flex flex-col w-[343px] md:w-[1080px] h-auto md:h-[3300px] pb-[20px]">
+            
+            <div className="sticky top-5 flex flex-col gap-[24px] md:mb-[90px] z-50">
+                <p className="text-[28px] md:text-[48px] font-[800] mb-[40px] md:mb-[0] text-[#191A1E]">Решения SoBes </p>
                 <div className="hidden md:flex w-[1080px] h-[49px] justify-between">
-                    {links.map((link, index) => (
-                        <a key={link.id} href={link.href}
-                            onClick={() => setActiveIndex(index)}
-                            className={`w-[209px] h-[49px] px-[24px] py-[16px] text-[14px] rounded-[56px] text-center ${
-                                activeIndex === index ? "bg-[#1F1F1F] text-[#FFFFFF]" : "bg-[] text-[#191A1E]"
-                            }`}>
-                            {link.label}
-                        </a>
-                    ))}
+                {links.map((link, index) => (
+                    <a key={link.id} href={link.href}
+                    onClick={() => {
+                        setActiveIndex(index)
+                    }}   
+                    className={`w-[209px] h-[49px] px-[24px] py-[16px] text-[14px] rounded-[56px] text-center ${
+                        activeIndex === index
+                        ? "bg-[#1F1F1F] text-[#FFFFFF]"
+                        : "bg-[#f7f8fb] text-[#191A1E]"
+                    }`}>
+                    {link.label}
+                    </a>
+                ))}
                 </div>
             </div>
+            {/* Другой контент родителя */}
+           
 
             <div className="hidden md:flex flex-col gap-[56px] w-[1080px]">
-                <div className="flex gap-[16px] w-[1080px] h-[543px] rounded-[32px]" id="section1">
+                <div className="flex gap-[16px] w-[1080px] h-[543px] rounded-[32px] " id="section1">
                     <img className="w-[623px] h-[543px]" src={imageSrc3} alt="phoneImg" />
                     <div className="flex flex-col justify-center gap-[56px] w-[441px] h-[543px] p-[56px] rounded-[32px] bg-[#FFFFFF]">
                         <div className="flex flex-col gap-[16px] ">
@@ -339,7 +348,7 @@ const Block_7 = ({ openForm }) => {
                 </div>
             </div>
             <div className="md:flex justify-end md:w-[1080px] mt-[40px] md:mt-[56px]">
-                <button onClick={openForm} className="w-[343px] md:w-[279px] h-[49px] md:h-[70px] rounded-[16px] md:rounded-[24px] p-[16px] md:p-[24px] bg-[#090A0D] text-[14px] md:text-[18px] text-[#fff] cursor-pointer">Попробовать AI-скрининг</button>
+                <button onClick={openForm} className="cursor-pointer w-[343px] md:w-[279px] h-[49px] md:h-[70px] rounded-[16px] md:rounded-[24px] p-[16px] md:p-[24px] bg-[#090A0D] text-[14px] md:text-[18px] text-[#fff]">Попробовать AI-скрининг</button>
             </div>
             
         </section>

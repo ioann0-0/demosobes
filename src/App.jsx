@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState } from 'react'
 import Block_1 from './components/Block_1'
 import Block_2 from './components/Block_2'
 import Block_4 from './components/Block_4'
@@ -14,10 +14,8 @@ import VideoSlider from './components/VideoSlider'
 import Header from './components/Header'
 import Hero from './components/Hero'
 
-
-
-
 function App() {
+
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const openForm = () => setIsModalOpen(true);

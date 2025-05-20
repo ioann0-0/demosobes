@@ -3,13 +3,13 @@ import women1 from '../assets/women1.svg';
 
 const Block_2 = () => {
     return (
-        <section className="w-[375px] h-[800px] flex flex-col items-center justify-center gap-[40px]">
-            <div className="flex flex-col justify-center items-center text-center gap-[26px]">
-                <div className='md:w-[714px]'>
+        <section className="w-[375px] h-[800px] flex flex-col items-center justify-center gap-[40px] md:mt-[100px]">
+            <div className="flex flex-col justify-center items-center text-center gap-[40px]">
+                <div className='md:w-[714px] flex flex-col gap-[16px]'>
                     <p className="text-[21px] md:text-[24px] font-[600] font-inter md:font-[600] text-[#191A1E]">Первый AI-сервис</p>
-                    <p className="text-[28px] md:text-[48px] font-[600] font-inter">двухуровневого скрининга</p>
+                    <p className="text-[28px] md:text-[48px] font-[800] font-inter">двухуровневого скрининга</p>
                 </div>
-                <p className="text-[16px] md:text-[18px] md:w-[532px] font-[400] text-[#667085]">
+                <p className="text-[16px] md:text-[18px] md:w-[535px] font-[400] text-[#667085] leading-[1.4]">
                     Мы единственная компания в Казахстане, которая успешно запустила
                      систему двухуровневого скрининга на основе 
                      технологии Machine Learning (машинное обучение)
@@ -37,12 +37,12 @@ const Block_2 = () => {
                     </div>
                 </div>
 
-                <div className='flex flex-col gap-[24px] w-[327px] md:w-[378px] h-[274px] md:h-[350px] p-[24px] md:p-[32px] rounded-[24px] md:rounded-[32px] bg-[#FFFFFF] z-20 shadow-[6.56px_10.65px_27.86px_0px_#C0C1C945,24.59px_44.26px_50.81px_0px_#C0C1C93D,56.55px_99.17px_68.84px_0px_#C0C1C924,99.98px_177.02px_81.14px_0px_#C0C1C90A,155.71px_276.19px_88.51px_0px_#C0C1C903]'>
+                <div className='flex flex-col gap-[24px] w-[327px] md:w-[378px] h-[274px] md:h-[330px] p-[24px] md:p-[32px] rounded-[24px] md:rounded-[32px] bg-[#FFFFFF] z-20 shadow-[6.56px_10.65px_27.86px_0px_#C0C1C945,24.59px_44.26px_50.81px_0px_#C0C1C93D,56.55px_99.17px_68.84px_0px_#C0C1C924,99.98px_177.02px_81.14px_0px_#C0C1C90A,155.71px_276.19px_88.51px_0px_#C0C1C903]'>
                     <div className='flex items-center gap-[26px]'>
                         <img className='w-[61px] md:w-[67px] h-auto' src={women1} alt="women1" />
-                        <div>
-                            <p className='text-[13px] md:text-[16px] text-[#667085] font-[400] flex items-center'>Позиция</p>
-                            <p className='text-[18px] md:text-[18px] text-[#191A1E] font-[600]'>Менеджер по продажам</p>
+                        <div className='md:w-[250px]'>
+                            <p className='text-[13px] md:text-[16px] text-[#667085] font-[400]'>Позиция</p>
+                            <p className='text-[17px] md:text-[18px] text-[#191A1E] font-[600]'>Менеджер по продажам</p>
                         </div>
                     </div>
                     <div className='flex flex-col gap-[13px]'>

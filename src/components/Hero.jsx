@@ -12,14 +12,14 @@ const Hero = () => {
 
       <div className="flex flex-col md:flex-row items-center text-center md:text-left max-w-7xl mx-auto relative z-10">
         <div className='flex  items-center'>
-          <p className="text-[77px] font-[900] md:text-9xl md:text-[175px] from-[#191A1E] md:ml-[-160px] md:mb-[150px] z-0">
+          <p className="relative text-[77px] font-[800] font-inter md:text-[175px] md:right-[200px] md:bottom-[70px] text-[#191A1E] z-0">
             SoBes
           </p>
-          <p className="text-[77px] font-[800] md:text-[175px] md:ml-[200px] md:mt-[75px]  text-transparent bg-clip-text bg-cover bg-center bg-[url('/phoneGif.gif')] md:bg-[url('/laptopGif.gif')] z-30  ">
+          <p className="relative text-[77px] font-[800] font-inter md:text-[165px] md:top-[74px] md:right-[10px] text-transparent bg-clip-text bg-cover bg-center bg-[url('/phoneGif.gif')] md:bg-[url('/laptopGif.gif')] z-30">
             AI
           </p>
         </div>
-        <div className="w-[294px] h-auto md:w-[420px] md:h-auto mt-[-40px] md:mt-[0px] md:ml-[-530px] z-20">
+        <div className="w-[294px] h-auto md:w-[420px] md:h-auto mt-[-40px] md:mt-[21px] md:ml-[-538px] z-20">
           <img src={women_and_robat} alt="Hero" className="w-full" />
         </div>
       </div>

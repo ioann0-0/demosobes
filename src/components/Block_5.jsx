@@ -4,7 +4,7 @@ import shield from '../assets/icons/shield.png'
 
 const Block_5 = ({ openForm }) => {
     return (
-        <section className='flex flex-col w-[343px] md:w-[1080px] h-[1048px] md:h-[787px] gap-[16px] items-center mb-[300px]'>
+        <section className='flex flex-col w-[343px] md:w-[1080px] h-[1048px] md:h-[787px] gap-[16px] items-center mb-[180px]'>
             <div>
                 <div className='flex flex-col items-center text-center justify-center gap-[16px] mb-[40px] md:mb-[56px]'>
                     <p className='text-[28px] md:text-[48px] text-[#191A1E] font-[800]'>Всего за 1 день</p>
@@ -40,13 +40,17 @@ const Block_5 = ({ openForm }) => {
             <div className='flex flex-row flex-wrap w-[343px] md:w-[1080px] gap-[16px]'>
                 <div className='flex flex-col justify-center w-[343px] md:w-[532px] h-[195px] md:h-[242px] p-[24px] md:p-[44px] rounded-[24px] md:rounded-[32px] gap-[24px] bg-[#FFFFFF]'>
                     <img className='w-[45px] h-[45px]' src={flesh} alt="flesh" />
-                    <p className='text-[#191A1E] text-[16px] md:text-[21px] font-[700]'>Результаты уже в первую неделю</p>
-                    <p className='text-[#667085] text-[14px] md:text-[16px] font-[400]'>Быстрое внедрение системы, простая настройка и автоматическая работа 24/7</p>
+                    <div className='flex flex-col gap-[16px]'>
+                        <p className='text-[#191A1E] text-[16px] md:text-[21px] font-[700]'>Результаты уже в первую неделю</p>
+                        <p className='text-[#667085] text-[14px] md:text-[16px] font-[400]'>Быстрое внедрение системы, простая настройка и автоматическая работа 24/7</p>
+                    </div>
                 </div>
                 <div className='flex flex-col justify-center w-[343px] md:w-[532px] h-[195px] md:h-[242px] p-[24px] md:p-[44px] rounded-[24px] md:rounded-[32px] gap-[24px] bg-[#FFFFFF]'>
                     <img className='w-[45px] h-[45px]' src={shield} alt="shield" />
-                    <p className='text-[#191A1E] text-[16px] md:text-[21px] font-[700]'>Безопасность данных</p>
-                    <p className='text-[#667085] text-[14px] md:text-[16px] font-[400]'>Серверы SoBes находятся в Казахстане, соблюдены все требования закона РК о <a href='https://www.google.kz/?hl=ru' className='cursor-pointer relative text-[#667085] after:content-[""] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:w-full after:bg-[#667085] hover:after:bg-[#667085]'>персональных данных</a></p>
+                    <div className='flex flex-col gap-[16px]'>
+                        <p className='text-[#191A1E] text-[16px] md:text-[21px] font-[700]'>Безопасность данных</p>
+                        <p className='text-[#667085] text-[14px] md:text-[16px] font-[400]'>Серверы SoBes находятся в Казахстане, соблюдены все требования закона РК о <a href='https://www.google.kz/?hl=ru' className='cursor-pointer relative text-[#667085] after:content-[""] after:absolute after:left-0 after:bottom-0 after:h-[1px] after:w-full after:bg-[#667085] hover:after:bg-[#667085]'>персональных данных</a></p>
+                    </div>
                 </div>
             </div>
         </section>

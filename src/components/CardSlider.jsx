@@ -65,10 +65,10 @@ const CardSlider = ({ openForm }) => {
   };
 
   return (
-    <section className='flex flex-col md:flex-row w-[343px] md:w-[1537px] h-[750px] md:h-[560px] gap-[40px] md:gap-[107px] mt-[75px] md:mt-[160px] md:ml-[440px] overflow-visible'>
-      <div className='flex flex-col gap-[40px] '>
+    <section className='flex flex-col md:flex-row w-[343px] md:w-[1537px] h-[750px] md:h-[560px] gap-[40px] md:gap-[107px] mt-[75px] md:mt-[160px] md:ml-[460px] overflow-visible'>
+      <div className='flex flex-col md:w-[532px] gap-[40px] justify-center'>
         <img className='w-[241px] md:w-[265px] h-auto' src={LogosComps} alt="LogosComps" />
-        <p className='text-[28px] md:text-[48px] text-[#191A1E] font-[800]'>
+        <p className='text-[28px] md:text-[48px] text-[#191A1E] font-[800] leading-[1.2]'>
           Результаты наших<br /> клиентов
         </p>
         <button onClick={openForm} className='cursor-pointer hidden md:flex w-[155px] h-[70px] bg-[#090A0D] text-[16px] text-[#FFFFFF] font-[500] p-[24px] rounded-[24px] items-center justify-center'>

@@ -18,18 +18,18 @@ const Header = ({ openForm }) => {
   const toggleMenu = () => setMenuOpen(!menuOpen);
 
   return (
-    <header tabIndex="-1" className="fixed top-[10px] flex items-center justify-between gap-[40px] z-60 bg-[#FFFFFF] rounded-[20px] px-[37px] py-[16px]">  
+    <header tabIndex="-1" className="md: fixed  transform -translate-x-1/2 mt-4  w-[343px] md:w-[1080px] ml-[343px] md:ml-[1080px]  h-24 z-50 bg-white px-10 py-5 flex justify-between items-center rounded-[20px]">  
       {/* Логотип */}
       <a href='' >
         <img src={logoSoBes} alt="Logo" className="w-20 md:w-32" />
       </a>
 
       {/* Навигация для больших экранов */}
-      <nav className="hidden md:flex items-center justify-center gap-[4px]">
-        <a href="#" className="text-[14px] text-[#090A0D] font-[500] p-[8px]">Возможности</a>
-        <a href="#" className="text-[14px] text-[#090A0D] font-[500] p-[8px]">Кейсы</a>
-        <a href="#" className="text-[14px] text-[#090A0D] font-[500] p-[8px]">Почему Sobes?</a>
-        <a href="#" className="text-[14px] text-[#090A0D] font-[500] p-[8px]">Отзывы</a>
+      <nav className="space-x-6 hidden md:flex">
+        <a href="#" className="scheme-dark hover:text-black">Возможности</a>
+        <a href="#" className="scheme-dark hover:text-black">Кейсы</a>
+        <a href="#" className="scheme-dark hover:text-black">Почему Sobes?</a>
+        <a href="#" className="scheme-dark hover:text-black">Отзывы</a>
       </nav>
 
       
@@ -37,7 +37,7 @@ const Header = ({ openForm }) => {
           <img className='w-[41px] h-[41px]' src={Button_HR} alt="Button HR" />
       </a>
       {/* Разделитель на больших экранах */}
-      <div className="w-[2px] h-[40px] bg-[#f2f3f7]"></div>
+      <div className="w-[3px] h-[80%] bg-[#f2f3f7]"></div>
 
       {/* Элементы для мобильных устройств */}
       <div className="flex space-x-1">
@@ -80,16 +80,16 @@ const Header = ({ openForm }) => {
             </button>
 
             {/* Кнопка Войти как HR с нужным фоном и размерами */}
-            <button className="text-[14px] text-[#090A0D] font-[500]">
+            <button className="bg-[#f7f8fb] text-[#090A0D] px-3 py-2 rounded-[12px] w-full hover:bg-[#e4e7ec] transition">
               Войти как HR
             </button>
           </nav>
         </div>
 
         {/* Кнопки для больших экранов */}
-        <div className="hidden md:flex items-center justify-center gap-[20px]">
-          <a href='#' className="text-[14px] text-[#090A0D] font-[500]">Войти как HR</a>
-          <button onClick={ openForm } className="cursor-pointer text-[14px] text-[#FFF] font-[500] w-[201px] h-[41px] rounded-[12px] bg-[#090A0D]">
+        <div className="hidden md:flex space-x-6">
+          <a href='#' className="text-[#090A0D] flex items-center ">Войти как HR</a>
+          <button onClick={ openForm } className="bg-black text-white px-3 py-2 rounded-[12px] hover:bg-black-600 transition cursor-pointer">
             Получить консультацию
           </button>
           <a href=''>

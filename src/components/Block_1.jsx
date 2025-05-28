@@ -13,7 +13,7 @@ const Block_1 = ({ openForm }) => {
         <section className="flex flex-col items-center w-[375px] md:w-[1080px] h-[1100px] md:h-[594px]">
             <div className="flex flex-row flex-wrap  justify-center gap-[16px]">
                 <div className='flex flex-col gap-[16px]'>
-                    <div class="flex flex-col  text-[#FFFFFF] w-[327px] h-[132px] p-[24px] rounded-[23px] md:w-[532px] md:h-[182px] md:p-[32px] md:rounded-[32px] bg-[radial-gradient(84.12%_194.65%_at_100%_108.97%,_#98F480_8.85%,_#31D887_22.61%,_#2A2E3B_57.12%,_#191A1E_100%)]">
+                    <div className="flex flex-col  text-[#FFFFFF] w-[327px] h-[132px] p-[24px] rounded-[23px] md:w-[532px] md:h-[182px] md:p-[32px] md:rounded-[32px] bg-[radial-gradient(84.12%_194.65%_at_100%_108.97%,_#98F480_8.85%,_#31D887_22.61%,_#2A2E3B_57.12%,_#191A1E_100%)]">
                         <p className="text-[16px] md:text-[21px] font-[700] ">Скрининг 1 000+ резюме</p>
                         <div className="flex mt-[10px]  gap-[10px] md:gap-[16px] items-center justify-left">
                             <p className="text-[12px] md:text-[14px] font-[400] mr-[19px]">Sobes</p>

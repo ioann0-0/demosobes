@@ -43,7 +43,7 @@ const LandingForm = ({ isOpen, onClose }) => {
         try {
             const response = await axios.post(
                 'https://test.api.sobes.kz/hr/hr-utils/landingform',
-                formData,
+                { ...formData, utmSource: 'landing' },
                 {
                     headers: { 'Content-Type': 'application/json' },
                 }

@@ -106,9 +106,9 @@ const Block_7 = ({ openForm  }) => {
 
     return (
         <section className="relative flex flex-col w-[343px] md:w-[1080px] h-auto md:h-[3300px] pb-[20px]">
-            
+            <p className="text-[28px] md:text-[48px] font-[800] mb-[40px] md:mb-[0] text-[#191A1E]">Решения SoBes </p>
             <div className="sticky top-5 flex flex-col gap-[24px] md:mb-[90px] z-50">
-                <p className="text-[28px] md:text-[48px] font-[800] mb-[40px] md:mb-[0] text-[#191A1E]">Решения SoBes </p>
+                <p className="text-[28px] md:text-[48px] font-[800] mb-[40px] md:mb-[0]"><br/></p>
                 <div className="hidden md:flex w-[1080px] h-[49px] justify-between">
                 {links.map((link, index) => (
                     <a key={link.id} href={link.href}
